@@ -34,3 +34,27 @@ body {
     --color-bg: #faf8f4;
     --color-text: #7fd1b9;
 }
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.card {
+    padding: 24px;
+    border: 1px solid var(--color-primary);
+    border-radius: 12px;
+}
+
+@media (min-width: 768px) {
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
